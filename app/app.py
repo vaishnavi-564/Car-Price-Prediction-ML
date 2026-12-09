@@ -121,6 +121,27 @@ div[data-testid="stForm"] {
     border: 1px solid #E5E8F5;
 }
 
+/* Fix button visibility */
+.stButton > button {
+    background-color: #263B80 !important;
+    color: #FFFFFF !important;
+    border: 1px solid #263B80 !important;
+    border-radius: 10px !important;
+    font-weight: 600 !important;
+}
+
+.stButton > button:hover {
+    background-color: #4059B5 !important;
+    color: #FFFFFF !important;
+    border: 1px solid #4059B5 !important;
+}
+
+/* Fix button text inside nested elements */
+.stButton > button p {
+    color: #FFFFFF !important;
+}
+
+
 </style>
 """, unsafe_allow_html=True)
 
