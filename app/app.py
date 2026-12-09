@@ -5,6 +5,7 @@ import numpy as np
 import pandas as pd
 import streamlit as st
 
+
 # --------------------------------------------------
 # PROJECT PATHS AND MODEL IMPORT
 # --------------------------------------------------
@@ -13,7 +14,11 @@ sys.path.insert(0, str(BASE_DIR))
 
 from src.predict import predict_car_price
 
-
+# --------------------------------------------------
+# NAVIGATION CALLBACK
+# --------------------------------------------------
+def go_to_prediction():
+    st.session_state["page_nav"] = "💰  Price Prediction"
 # --------------------------------------------------
 # PAGE CONFIG
 # --------------------------------------------------
@@ -210,6 +215,62 @@ st.markdown(
     hr {{
         border-color: {C["border"]};
     }}
+
+/* ===== GLOBAL TEXT VISIBILITY ===== */
+
+/* Main dashboard headings */
+.stMain h1,
+.stMain h2,
+.stMain h3,
+.stMain h4,
+.stMain h5 {
+    color: #172554 !important;
+    font-weight: 700 !important;
+}
+
+/* Main dashboard paragraphs and labels */
+.stMain p,
+.stMain label,
+.stMain .stMarkdown,
+.stMain [data-testid="stMetricLabel"],
+.stMain [data-testid="stMetricValue"] {
+    color: #334155 !important;
+}
+
+/* Hero banner text */
+.stMain .hero h1,
+.stMain .hero h2,
+.stMain .hero p {
+    color: #172554 !important;
+}
+
+/* Buttons */
+.stButton > button {
+    background-color: #263B80 !important;
+    color: #FFFFFF !important;
+    border: 1px solid #263B80 !important;
+    font-weight: 700 !important;
+    border-radius: 10px !important;
+}
+
+.stButton > button p {
+    color: #FFFFFF !important;
+}
+
+.stButton > button:hover {
+    background-color: #4059B5 !important;
+    color: #FFFFFF !important;
+}
+
+/* Input labels */
+.stTextInput label,
+.stNumberInput label,
+.stSelectbox label,
+.stSlider label {
+    color: #172554 !important;
+    font-weight: 600 !important;
+}
+
     </style>
     """,
     unsafe_allow_html=True,
@@ -372,9 +433,11 @@ if page == "🏠  Dashboard":
             """,
             unsafe_allow_html=True,
         )
-        if st.button("Open Price Prediction →", use_container_width=True):
-            st.session_state["page_nav"] = "💰  Price Prediction"
-            st.rerun()
+        st.button(
+    "Open Price Prediction →",
+    use_container_width=True,
+    on_click=go_to_prediction
+)
     with right:
         st.markdown("### ✨ What you can explore")
         st.markdown(
