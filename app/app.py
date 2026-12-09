@@ -141,6 +141,49 @@ div[data-testid="stForm"] {
     color: #FFFFFF !important;
 }
 
+/* FIX: Make dashboard text clearly visible */
+
+/* General text */
+.stApp p,
+.stApp li,
+.stApp label,
+.stApp .stMarkdown,
+.stApp [data-testid="stWidgetLabel"] {
+    color: #26334D !important;
+    opacity: 1 !important;
+}
+
+/* Input field labels */
+.stApp .stSelectbox label,
+.stApp .stTextInput label,
+.stApp .stNumberInput label,
+.stApp .stMultiSelect label {
+    color: #26334D !important;
+    font-weight: 600 !important;
+}
+
+/* Metric labels and values */
+.stApp [data-testid="stMetricLabel"],
+.stApp [data-testid="stMetricValue"],
+.stApp [data-testid="stMetricDelta"] {
+    color: #26334D !important;
+    opacity: 1 !important;
+}
+
+/* Headings */
+.stApp h1,
+.stApp h2,
+.stApp h3,
+.stApp h4 {
+    color: #172554 !important;
+    opacity: 1 !important;
+}
+
+/* Prediction result text */
+.stApp [data-testid="stMarkdownContainer"] p {
+    color: #26334D !important;
+    opacity: 1 !important;
+}
 
 </style>
 """, unsafe_allow_html=True)
