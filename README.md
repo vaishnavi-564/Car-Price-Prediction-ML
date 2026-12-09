@@ -129,6 +129,20 @@ The optimized Decision Tree achieved the best R² score and lowest MAE among the
 3. **Data Insights:** Explores price distributions, manufacturers, horsepower and vehicle characteristics.
 4. **Model Performance:** Compares regression models and visualizes prediction accuracy, errors and feature importance.
 
+## 🖥️ Application Screenshots
+
+### Home Dashboard
+![Home Dashboard](screenshots/home.png/)
+
+### Car Price Prediction
+![Price Prediction](screenshots/price_prediction.png)
+
+### Data Insights
+![Data Insights](screenshots/data_insights.png)
+
+### Model Performance
+![Model Performance](screenshots/model_performance.png)
+
 ## ⚙️ Installation and Setup
 
 ### 1. Clone the repository
